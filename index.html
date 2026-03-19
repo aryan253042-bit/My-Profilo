@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+}
+
+.wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVBAR */
+header {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fa9420;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fdfcfb;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f89538;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero span {
+  color: #f88538;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.about h2 {
+  margin-bottom: 10px;
+  color: #f89e38;
+}
+
+/* CARD SECTION */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 50px 0;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrapper nav">
+    <div class="logo">A4YAN</div>
+    <nav>
+      <ul>
+        <li><a href="projects.html">My Projects</a></li>
+        <li><a href="https://www.instagram.com/a4yan.36?igsh=ZnI3N3c3MXp6NjQx">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/aryan-tomar-16589a381?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Linkedin</a></li>
+        <li><a href="qurey.html">Query</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Hi, I'm <span>Aryan</span></h1>
+    <p>Frontend Developer | Gamer | FreeStyle</p>
+  </div>
+</section>
+
+<section class="wrapper about" id="about">
+  <img src="WhatsApp Image 2026-03-03 at 19.37.32.jpeg" alt="profile">
+  <div>
+    <h2>About Me</h2>
+    <p>
+       <br>
+       
+👋 Hello, I'm Aryan Tomar, and I am a passionate and growth-focused individual who believes in creating my own path in life. I am someone who loves to learn new things, take on challenges, and continuously improve myself both personally and professionally.
+<br>
+<br>
+I have a strong interest in technology and web development, and I am currently working on building my skills in HTML, CSS, and creative web design. I enjoy turning ideas into reality by creating attractive and functional websites. Along with this, I am also exploring different ways to build something of my own, like a startup, online business, or personal brand, because I don’t want to follow the traditional 9–5 job life. My goal is to become successful, independent, and financially strong.
+<br>
+<br>
+My vision for the future is to become a **successful entrepreneur and skilled developer, someone who creates value, inspires others, and lives a life full of freedom and achievement.
+
+    </p>
+  </div>
+</section>
+
+<section class="wrapper cards">
+  <div class="card">
+    <h3>🎯 My Vision</h3>
+    <p>In the future, I see myself as a successful entrepreneur and skilled developer, someone who creates value and inspires others. I want to live a life where I have freedom, financial stability, and the ability to help my family and others.</p>
+  </div>
+  <div class="card">
+    <h3>🎮 My Interests & Skills</h3>
+    <p>Apart from my passion for technology, I also have a strong interest in gaming. Gaming is not just a hobby for me — it helps me improve my focus, decision-making, and strategic thinking skills. I enjoy exploring different types of games and learning new techniques to improve my performance.</p>
+  </div>
+  <div class="card">
+    <h3>⚡ My Personality</h3>
+    <p>am a focused and growth-oriented person who believes in constantly improving myself. I like to take challenges as opportunities to learn and become better. I am not afraid to step out of my comfort zone and try new things.I have a positive mindset and always try to stay motivated, even when things get tough. I believe that consistency and discipline are the keys to success, and I try to follow them in my daily life.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Aryan Tomar</p>
+</footer>
+
+</body>
+</html>

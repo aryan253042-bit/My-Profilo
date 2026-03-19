@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Navratri</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(45deg, #ff512f, #dd2476);
+        font-family: 'Segoe UI', sans-serif;
+        text-align: center;
+        color: white;
+        overflow: hidden;
+    }
+
+    h1 {
+        font-size: 3rem;
+        margin-top: 18%;
+        animation: glow 2s infinite alternate;
+    }
+
+    p {
+        font-size: 1.5rem;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    .by {
+        position: absolute;
+        bottom: 20px;
+        width: 100%;
+        font-size: 1.2rem;
+        opacity: 0.8;
+        animation: fadeIn 4s ease-in-out;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px yellow, 0 0 20px orange; }
+        to { text-shadow: 0 0 20px white, 0 0 30px red; }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(50px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.3);
+        animation: float 10s infinite;
+    }
+
+    @keyframes float {
+        from { transform: translateY(100vh); }
+        to { transform: translateY(-10vh); }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🌸 Happy Navratri 🌸</h1>
+<p>May Maa Durga bless you with happiness, success & prosperity 🙏</p>
+
+<div class="by">✨ By Aryan Tomar ✨</div>
+
+<script>
+    for(let i=0; i<25; i++){
+        let c = document.createElement("div");
+        c.classList.add("circle");
+        c.style.width = c.style.height = Math.random()*20 + "px";
+        c.style.left = Math.random()*100 + "vw";
+        c.style.animationDuration = (5 + Math.random()*5) + "s";
+        document.body.appendChild(c);
+    }
+</script>
+
+</body>
+</html>
